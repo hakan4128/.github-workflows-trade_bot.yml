@@ -27,3 +27,4 @@ jobs:
       - name: Run Trade Bot
         run: |
           python trade_bot.py
+Commit mesajı yaz: Add workflow for trade bot
